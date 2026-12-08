@@ -7,3 +7,9 @@ button,select,input,textarea{font-family:inherit}
 /* Lao is served locally; use it before system fallbacks for every Lao codepoint. */
 body{font-family:"RuLao Looped","Noto Sans",Arial,sans-serif}
 :lang(lo),.lao,.part-btn[lang="lo"]{font-family:"RuLao Looped","Noto Sans Lao Looped","Noto Looped Lao",sans-serif!important}
+
+/* In-page choices: native mobile select popups ignore web fonts. */
+.rl-lao-choice{display:block;width:100%;max-width:100%;margin:6px 0;min-width:0;position:relative;font-family:"RuLao Looped","Noto Sans",Arial,sans-serif!important;font-size:1rem;line-height:1.65}
+.rl-lao-choice>.rl-lao-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none;padding:9px 12px;border:1px solid #bfc9d5;border-radius:8px;background:white;color:#252525;font-weight:400;cursor:pointer;min-height:44px}
+.rl-lao-summary::-webkit-details-marker{display:none}.rl-lao-summary:focus-visible,.rl-lao-option:focus-visible{outline:3px solid #C5A05A;outline-offset:2px}.rl-lao-summary[aria-invalid=true]{border-color:#CE1126}.rl-lao-value{overflow-wrap:anywhere;min-width:0}.rl-lao-caret{flex:none;color:#526071}.rl-lao-choice[open] .rl-lao-caret{transform:rotate(180deg)}
+.rl-lao-choice>.rl-lao-options{display:grid;gap:6px;border:1px solid #dce2e9;border-radius:8px;padding:8px;margin:6px 0 0;background:#fff}.rl-lao-choice .rl-lao-option{display:block;text-align:left;width:100%;min-height:44px;padding:8px 12px;background:white;border:1px solid #cbd5e1;border-radius:6px;color:#252525;font-family:"RuLao Looped","Noto Sans",Arial,sans-serif!important;font-weight:400;font-size:1.15rem;line-height:1.8;white-space:normal;overflow-wrap:anywhere}.rl-lao-choice .rl-lao-option[aria-pressed=true]{background:#E9EFF7;border-color:#002868}.rl-lao-choice .rl-lao-option:disabled{display:none}.rl-lao-choice:not([open])>.rl-lao-options{display:none}select[hidden]{display:none!important}
