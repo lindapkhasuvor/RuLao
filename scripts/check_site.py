@@ -1,4 +1,5 @@
 import json,re,pathlib
+from urllib.parse import urlsplit
 root=pathlib.Path(__file__).resolve().parents[1]
 data=json.loads((root/'data/course.json').read_text()); rows=data['lessons']; assert len(rows)==len({r['id'] for r in rows})==74
 assert len(data['modules'])==7
@@ -12,5 +13,5 @@ for r in rows:
 for p in root.rglob('*.html'):
  for href in re.findall(r'(?:href|src)="([^"#]+)"',p.read_text()):
   if href.startswith(('https:','http:','/')):continue
-  target=p.parent/href; assert target.exists(),(p,href)
+  target=p.parent/urlsplit(href).path; assert target.exists(),(p,href)
 print('OK:',len(rows),'lessons; relative links, IDs, audio visibility and manifests')
