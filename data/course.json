@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "date": "2026-12-07",
+  "version": "3.0",
+  "date": "2026-12-09",
   "base_url": "https://lindapkhasuvor.github.io/RuLao/",
   "intro": {
     "id": "intro",
@@ -11,10 +11,11 @@
     "writing": false,
     "vocab": false,
     "dialogue": false,
-    "status": "Теория PDF; практика на сайте",
+    "status": "Теория и практика доступны",
     "old_ids": [
       "00.01"
-    ]
+    ],
+    "online_theory": "web-adaptation"
   },
   "modules": [
     {
@@ -62,7 +63,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/1-1/",
-      "status": "Текст утверждён; практика перенесена на сайт; аудио запланировано"
+      "status": "Теория и практика доступны; аудио готовится",
+      "online_theory": "web-adaptation"
     },
     {
       "id": "1.2",
@@ -79,7 +81,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/1-2/",
-      "status": "Текст утверждён; практические задания подготовлены; аудио запланировано"
+      "status": "Теория и практика доступны; аудио готовится",
+      "online_theory": "web-adaptation"
     },
     {
       "id": "1.3",
@@ -96,7 +99,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/1-3/",
-      "status": "Текст утверждён; анимированные графики и практика подготовлены; аудио запланировано"
+      "status": "Теория и практика доступны; аудио готовится",
+      "online_theory": "web-adaptation"
     },
     {
       "id": "1.4",
@@ -113,7 +117,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/1-4/",
-      "status": "Текст утверждён; PDF и практика подготовлены; аудио и прописи не предусмотрены"
+      "status": "Теория и практика доступны",
+      "online_theory": "web-adaptation"
     },
     {
       "id": "1.5",
@@ -130,7 +135,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/1-5/",
-      "status": "PDF и практика готовы; прописи формы; порядок штрихов и аудио требуют проверки"
+      "status": "Теория и практика доступны; аудио готовится",
+      "online_theory": "web-adaptation"
     },
     {
       "id": "1.6",
@@ -147,7 +153,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/1-6/",
-      "status": "Текст утверждён; PDF, прописи, конструктор и упражнения подготовлены; аудио и направление штрихов ожидаются"
+      "status": "Теория и практика доступны; аудио готовится",
+      "online_theory": "web-adaptation"
     },
     {
       "id": "1.7",
@@ -164,7 +171,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/1-7/",
-      "status": "Текст утверждён; PDF и упражнения подготовлены; аудио ожидается"
+      "status": "Теория и практика доступны; аудио готовится",
+      "online_theory": "web-adaptation"
     },
     {
       "id": "1.8",
@@ -181,7 +189,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/1-8/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "1.9",
@@ -198,7 +207,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/1-9/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "1.10",
@@ -215,7 +225,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/1-10/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.1",
@@ -232,7 +243,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-1/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.2",
@@ -249,7 +261,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-2/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.3",
@@ -266,7 +279,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-3/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.4",
@@ -283,7 +297,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-4/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.5",
@@ -300,7 +315,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-5/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.6",
@@ -317,7 +333,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-6/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.7",
@@ -334,7 +351,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-7/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.8",
@@ -351,7 +369,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-8/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.9",
@@ -368,7 +387,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-9/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.10",
@@ -385,7 +405,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-10/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.11",
@@ -402,7 +423,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-11/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.12",
@@ -419,7 +441,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-12/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.13",
@@ -436,7 +459,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-13/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.14",
@@ -454,7 +478,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-14/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.15",
@@ -471,7 +496,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-15/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "2.16",
@@ -489,7 +515,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/2-16/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.1",
@@ -506,7 +533,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-1/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.2",
@@ -523,7 +551,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-2/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.3",
@@ -540,7 +569,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-3/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.4",
@@ -557,7 +587,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-4/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.5",
@@ -574,7 +605,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-5/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.6",
@@ -591,7 +623,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-6/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.7",
@@ -608,7 +641,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-7/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.8",
@@ -625,7 +659,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-8/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.9",
@@ -642,7 +677,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/3-9/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.10",
@@ -659,7 +695,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-10/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "3.11",
@@ -676,7 +713,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/3-11/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.1",
@@ -693,7 +731,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/4-1/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.2",
@@ -710,7 +749,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/4-2/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.3",
@@ -727,7 +767,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/4-3/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.4",
@@ -744,7 +785,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/4-4/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.5",
@@ -761,7 +803,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/4-5/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.6",
@@ -778,7 +821,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/4-6/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.7",
@@ -795,7 +839,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/4-7/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.8",
@@ -812,7 +857,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/4-8/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "4.9",
@@ -827,7 +873,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/4-9/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.1",
@@ -844,7 +891,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-1/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.2",
@@ -861,7 +909,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/5-2/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.3",
@@ -878,7 +927,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-3/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.4",
@@ -895,7 +945,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-4/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.5",
@@ -912,7 +963,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-5/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.6",
@@ -929,7 +981,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-6/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.7",
@@ -946,7 +999,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-7/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.8",
@@ -963,7 +1017,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-8/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.9",
@@ -980,7 +1035,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-9/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "5.10",
@@ -995,7 +1051,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/5-10/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.1",
@@ -1012,7 +1069,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/6-1/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.2",
@@ -1029,7 +1087,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/6-2/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.3",
@@ -1046,7 +1105,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/6-3/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.4",
@@ -1063,7 +1123,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/6-4/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.5",
@@ -1080,7 +1141,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/6-5/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.6",
@@ -1097,7 +1159,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/6-6/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.7",
@@ -1114,7 +1177,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/6-7/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.8",
@@ -1131,7 +1195,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/6-8/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.9",
@@ -1148,7 +1213,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/6-9/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "6.10",
@@ -1163,7 +1229,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/6-10/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "7.1",
@@ -1180,7 +1247,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/7-1/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "7.2",
@@ -1197,7 +1265,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/7-2/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "7.3",
@@ -1214,7 +1283,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/7-3/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "7.4",
@@ -1231,7 +1301,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/7-4/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "7.5",
@@ -1248,7 +1319,8 @@
       "vocab": false,
       "dialogue": false,
       "path": "lessons/7-5/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "7.6",
@@ -1265,7 +1337,8 @@
       "vocab": true,
       "dialogue": true,
       "path": "lessons/7-6/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "7.7",
@@ -1282,7 +1355,8 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/7-7/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     },
     {
       "id": "7.8",
@@ -1299,7 +1373,9 @@
       "vocab": true,
       "dialogue": false,
       "path": "lessons/7-8/",
-      "status": "План"
+      "status": "План",
+      "online_theory": "planned"
     }
-  ]
+  ],
+  "format": "online-first"
 }
