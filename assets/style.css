@@ -188,3 +188,45 @@ body{font-family:"RuLao Looped","Noto Sans",Arial,sans-serif}
  .rl-responsive-table:focus-visible,.rl-table:focus-visible,.rl-pdf-tone-table:focus-visible,.rl-pdf-scroll:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 }
 @media print{.rl-scroll-note{display:none!important}}
+
+/* Laosawan Education — Lilac Edition, shared screen theme. */
+@media screen{
+:root{--brand-navy:#182E46;--brand-blue:#426B88;--brand-jade:#9CAEA4;--brand-gold:#C9AD78;--brand-lilac:#B8AECF;--brand-ivory:#F5F4EF;--blue:var(--brand-navy);--gold:var(--brand-gold);--pale:var(--brand-ivory);--rl-bg:var(--brand-ivory);--rl-heading-red:var(--brand-navy);--rl-rule:var(--brand-lilac);--rl-ok:var(--brand-navy);--rl-ok-bg:var(--brand-jade);--rl-line:#d6d5d0}
+body{background:var(--brand-ivory)}
+header{background:var(--brand-navy);border:0;color:var(--brand-ivory)}
+header .logo,header .logo span{color:var(--brand-gold)}
+header .brand::before{content:"Laosawan Education";color:var(--brand-gold);font-size:.85rem;letter-spacing:.035em;font-weight:650}
+header .brand{flex-wrap:wrap;gap:.5rem 1rem}
+header .sub,header .muted,header .rl-global a{color:var(--brand-ivory)}
+header a:focus-visible{outline-color:var(--brand-lilac)}
+.orn{height:12px;opacity:1;background:var(--brand-navy) url("brand-weave.svg") repeat-x center}
+.rl-dashboard-hero{background:var(--brand-navy)!important;color:var(--brand-ivory)!important}
+.rl-dashboard-hero h1,.rl-dashboard-hero .rl-hero-brand{color:var(--brand-ivory)!important}
+.rl-dashboard-hero p{color:var(--brand-lilac)!important}
+.rl-hero-start{background:var(--brand-lilac);color:var(--brand-navy)!important}
+.rl-dashboard{background:transparent;border:0;gap:12px;padding:0}
+.rl-dashboard .rl-dashboard-link{background:var(--brand-lilac);border:1px solid var(--brand-blue)!important;border-radius:10px;padding:16px 12px}
+.rl-dashboard .rl-dashboard-link:hover{background:#cbc4dc}
+.rl-dashboard-icon{background:var(--brand-navy);color:var(--brand-gold)}
+.rl-dashboard-copy strong,.rl-dashboard-copy>span,.rl-dashboard-arrow{color:var(--brand-navy)}
+.eyebrow{color:var(--brand-blue)}
+a{color:var(--brand-blue)}
+button,.rl-primary{background:var(--brand-blue);border-color:var(--brand-blue);color:white}
+button.secondary,.rl-secondary{background:var(--brand-lilac);color:var(--brand-navy);border-color:var(--brand-blue)}
+button:hover:not(:disabled),.rl-primary:hover{background:var(--brand-navy);color:white}
+button.secondary:hover:not(:disabled),.rl-secondary:hover{background:#cbc4dc;color:var(--brand-navy)}
+button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible{outline:2px solid var(--brand-blue);outline-offset:3px}
+main .choices label:has(input:checked),.rl-lao-choice .rl-lao-option[aria-pressed=true]{background:var(--brand-lilac);border-color:var(--brand-navy)}
+.rl-print-lesson .rl-jump a[aria-current="location"]{background:var(--brand-lilac);color:var(--brand-navy);border-color:var(--brand-navy)}
+.rl-mark[aria-pressed=true]{background:var(--brand-jade);border-color:var(--brand-navy);color:var(--brand-navy)}
+#rl-progress-bar{accent-color:var(--brand-jade);border:1px solid var(--brand-blue);border-radius:8px}
+#rl-progress-bar::-webkit-progress-bar{background:var(--brand-ivory);border-radius:8px}
+#rl-progress-bar::-webkit-progress-value{background:var(--brand-jade);border-right:1px solid var(--brand-navy)}
+#rl-progress-bar::-moz-progress-bar{background:var(--brand-jade)}
+.rl-rule-box{background:var(--brand-lilac);color:var(--brand-navy)}
+.rl-reference-box,.rl-responsive-table tbody tr:nth-child(even),.rl-table tbody tr:nth-child(even){background:var(--brand-ivory)}
+.rl-phrase-lao{color:var(--brand-navy)}
+footer{background:var(--brand-navy);color:var(--brand-ivory)}
+footer a{color:var(--brand-lilac)}
+@media(max-width:480px){header .brand::before{flex-basis:100%}}
+}
