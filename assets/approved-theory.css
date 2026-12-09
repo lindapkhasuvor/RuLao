@@ -46,3 +46,13 @@
     font-size: .84em;
   }
 }
+
+.rl-intro-tones { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: 1.2rem; }
+.rl-intro-tones figure { margin: 0; text-align: center; }
+.rl-intro-tones svg { display: block; width: 100%; max-width: 14rem; height: auto; margin-inline: auto; }
+.rl-intro-tones figcaption { margin-top: .35rem; color: #002868; font-weight: 600; }
+.rl-duration { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: .6em; align-items: center; margin: .65em 0; }
+.rl-duration i { display: block; height: .55em; background: #002868; }
+.rl-duration-short i { width: 50%; background: #c5a05a; }
+[data-source="Lao_Introduction_final.pdf"] .rl-duration-short i { width: 47.5%; background: #002868; }
+[data-source="Lao_Introduction_final.pdf"] .rl-duration-long i { background: #ce1126; }
