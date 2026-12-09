@@ -94,10 +94,10 @@ body:has(.sheet){background:var(--brand-ivory)}
 
 /* Approved ornament roles: one shared border, two optional homepage accents. */
 @media screen{
-.rl-dashboard-hero::before{content:"";position:absolute;top:12px;right:12px;width:clamp(48px,12vw,96px);aspect-ratio:1;background:url("ornament-corner.svg") no-repeat center / contain;transform:scaleX(-1);pointer-events:none;opacity:.8}
+.rl-dashboard-hero::before{content:"";position:absolute;top:12px;right:12px;width:clamp(90px,18vw,144px);aspect-ratio:1;background:url("ornament-corner.svg") no-repeat center / contain;transform:scaleX(-1);pointer-events:none;opacity:1}
 .rl-dashboard-hero::after{display:none}
-.rl-dashboard-hero{padding-right:clamp(80px,22%,180px)!important}
+.rl-dashboard-hero{padding-right:clamp(112px,24%,190px)!important}
 .rl-dashboard-hero > *{position:relative;z-index:1;min-width:0}
-@media(max-width:560px){.rl-dashboard-hero{padding-right:72px!important}.rl-dashboard-hero::before{width:48px;right:8px;top:8px}}
+@media(max-width:560px){.rl-dashboard-hero{padding-right:24px!important}.rl-dashboard-hero::before{width:clamp(80px,26vw,112px);right:10px;top:10px}.rl-dashboard-hero .rl-hero-brand{max-width:calc(100% - 104px);min-height:72px}.rl-dashboard-hero h1{margin-top:12px}}
 .rl-home-footer::before{content:"";display:block;width:min(160px,75%);height:16px;margin:0 auto 8px;background:url("ornament-divider.svg") no-repeat center / contain;pointer-events:none}
 }
