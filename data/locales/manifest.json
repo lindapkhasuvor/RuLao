@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "defaultLocale": "ru",
+  "brand": "Laosawan Education",
+  "editions": [
+    {
+      "locale": "ru",
+      "name": "RuLao",
+      "published": true,
+      "status": "published",
+      "interface": "data/locales/ru.json"
+    },
+    {
+      "locale": "en",
+      "name": "EnLao",
+      "published": false,
+      "status": "planned",
+      "interface": null
+    },
+    {
+      "locale": "fr",
+      "name": "FrLao",
+      "published": false,
+      "status": "planned",
+      "interface": null
+    },
+    {
+      "locale": "de",
+      "name": "DeLao",
+      "published": false,
+      "status": "planned",
+      "interface": null
+    },
+    {
+      "locale": "it",
+      "name": "ItLao",
+      "published": false,
+      "status": "planned",
+      "interface": null
+    },
+    {
+      "locale": "es",
+      "name": "EsLao",
+      "published": false,
+      "status": "planned",
+      "interface": null
+    }
+  ]
+}
