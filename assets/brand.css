@@ -8,7 +8,7 @@ header .brand::before{content:"Laosawan Education";color:var(--brand-gold);font-
 header .brand{flex-wrap:wrap;gap:.5rem 1rem}
 header .sub,header .muted,header .rl-global a{color:var(--brand-ivory)}
 header a:focus-visible{outline-color:var(--brand-lilac)}
-.orn{height:12px;opacity:1;background:var(--brand-navy) url("ornament-border.svg?v=20261209-3") repeat-x center / 32px 12px}
+.orn{height:24px;opacity:1;background:var(--brand-navy) url("ornament-border.svg?v=20261209-4") repeat-x center / auto 100%}
 .rl-dashboard-hero{background:var(--brand-navy)!important;color:var(--brand-ivory)!important}
 .rl-dashboard-hero h1,.rl-dashboard-hero .rl-hero-brand{color:var(--brand-ivory)!important}
 .rl-dashboard-hero p{color:var(--brand-lilac)!important}
