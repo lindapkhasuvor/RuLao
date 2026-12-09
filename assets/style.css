@@ -37,3 +37,51 @@ body{font-family:"RuLao Looped","Noto Sans",Arial,sans-serif}
  .rl-phrase-speaker { font-weight:700; }
  @media(max-width:480px) { .rl-table th,.rl-table td,.rl-responsive-table th,.rl-responsive-table td { padding:.4em .3em; } }
 }
+
+/* RuLao screen hierarchy: headings, language examples and learning highlights.
+   Decoration must never encode the answer or override linguistic class colours. */
+:root {
+  --rl-heading-red:#A61028;
+  --rl-marker-gold:#F5E8BE;
+  --rl-marker-blue:#E9EFF7;
+}
+@media screen {
+  main .panel > h2, main .rl-section-heading, main .rl-theory-section > h2 {
+    color:var(--rl-heading-red);
+    border-inline-start:3px solid var(--gold);
+    padding-inline-start:.55em;
+  }
+  main .panel > h3, main .rl-theory-section > h3 {
+    color:var(--rl-heading-red);
+    font-weight:700;
+  }
+  .rl-study-phrase {
+    margin: .85rem 0 1.15rem;
+    padding: 0;
+  }
+  .rl-phrase-lao {
+    color:var(--blue);
+    font-weight:500;
+    line-height:1.75;
+  }
+  .rl-phrase-transcription {
+    color:#465568;
+  }
+  .rl-phrase-translation {
+    color:var(--ink);
+  }
+  /* Optional marker for selected terms in theory, never a whole paragraph. */
+  .rl-key-term, .rl-theory-section mark, .rl-approved-theory mark {
+    color:inherit;
+    background:linear-gradient(transparent 52%, var(--rl-marker-gold) 52%, var(--rl-marker-gold) 94%, transparent 94%);
+    -webkit-box-decoration-break:clone;
+    box-decoration-break:clone;
+    padding-inline:.06em;
+  }
+  .rl-key-term.rl-marker-blue, .rl-theory-section mark.rl-marker-blue, .rl-approved-theory mark.rl-marker-blue {
+    background:linear-gradient(transparent 52%, var(--rl-marker-blue) 52%, var(--rl-marker-blue) 94%, transparent 94%);
+  }
+  @media (forced-colors:active) {
+    .rl-key-term, .rl-theory-section mark, .rl-approved-theory mark { text-decoration:underline; }
+  }
+}

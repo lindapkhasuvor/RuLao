@@ -68,3 +68,29 @@
  .rl-pdf-section { padding:clamp(12px,3vw,24px); }
  @media(max-width:480px) { .rl-reading-table th,.rl-reading-table td,.rl-pdf-tone-table th,.rl-pdf-tone-table td { padding:.4em .25em; } }
 }
+
+/* Shared hierarchy for the approved theory adaptation, screen only. */
+@media screen {
+  .rl-pdf-section h2.rl-pdf-heading {
+    color:var(--rl-heading-red)!important;
+    border-inline-start:3px solid var(--gold);
+    padding-inline-start:.55em;
+    margin:1.5rem 0 .8rem!important;
+  }
+  .rl-pdf-section > h2.rl-pdf-heading:first-child { margin-top:0!important; }
+  .rl-pdf-section h3.rl-pdf-heading {
+    color:var(--rl-heading-red)!important;
+    font-weight:700;
+    margin:1.25rem 0 .6rem!important;
+  }
+  /* A restrained marker under the leading language example of a subsection.
+     Keep the phrase in the normal text flow and preserve all tone marks. */
+  .rl-pdf-heading + .rl-study-phrase > .rl-phrase-lao {
+    display:inline;
+    background:linear-gradient(transparent 58%, var(--rl-marker-gold) 58%, var(--rl-marker-gold) 92%, transparent 92%);
+    -webkit-box-decoration-break:clone;
+    box-decoration-break:clone;
+    padding-inline:.06em;
+  }
+  .rl-pdf-heading + .rl-study-phrase > .rl-phrase-transcription { margin-top:.15rem; }
+}
