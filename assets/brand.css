@@ -71,3 +71,15 @@ body:has(.sheet){background:var(--brand-ivory)}
 .rl-downloads a{background:var(--brand-lilac);color:var(--brand-navy);border-color:var(--brand-blue)}
 .rl-lao-choice .rl-lao-summary:focus-visible,.rl-lao-choice .rl-lao-option:focus-visible{outline-color:var(--brand-blue)}
 }
+
+/* Mobile viewport containment without clipping educational content. */
+@media screen{
+ html,body{width:100%;min-width:0}
+ body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ header,main.wrap,footer{width:100%;min-width:0}
+ header .wrap{width:100%;min-width:0}
+ header .brand,header .brand::before,header .sub{min-width:0;max-width:100%}
+ main img,main svg,main canvas{max-width:100%}
+ main .rl-table,main .rl-responsive-table,main .rl-pdf-tone-table{min-width:0;max-width:100%}
+ @media(max-width:480px){header .brand::before{font-size:clamp(1rem,4.5vw,1.22rem);white-space:normal}main .navigation{gap:8px 14px}main .rl-jump{width:100%}}
+}
