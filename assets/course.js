@@ -1,4 +1,31 @@
-(function(){"use strict";const key="rulao-course-v3:completed",ready=["intro","1.1","1.2","1.3","1.4","1.5","1.6","1.7"];let saved=true,done=new Set();try{const data=JSON.parse(localStorage.getItem(key)||"[]");if(Array.isArray(data))done=new Set(data.filter(x=>ready.includes(x)))}catch(e){saved=false}function persist(){try{localStorage.setItem(key,JSON.stringify([...done]));saved=true}catch(e){saved=false}}const q=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));const finish=q(".rl-finish");if(finish){const id=finish.dataset.lesson,b=q(".rl-mark"),st=q(".rl-mark-status");const render=()=>{const yes=done.has(id);b.textContent=yes?"Урок пройден · снять отметку":"Отметить урок пройденным";b.setAttribute("aria-pressed",String(yes));st.textContent=saved?(yes?"Отметка сохранена в этом браузере.":"Отметка не поставлена."):"Локальное сохранение недоступно."};b.onclick=()=>{done.has(id)?done.delete(id):done.add(id);persist();render()};render()}const progress=q("#rl-progress-bar");if(progress){const n=[...done].filter(x=>x!=="intro").length;progress.value=n;q("#rl-progress-text").textContent="Пройдено "+n+" из 74 уроков · доступно 7";q("#rl-intro-state").textContent=done.has("intro")?"Введение пройдено.":"Введение ещё не отмечено.";const next=ready.find(x=>!done.has(x)),a=q("#rl-resume");a.href=next==="intro"?"intro/":next?"lessons/"+next.replace(".","-")+"/":"#program";a.textContent=next?"Продолжить: "+(next==="intro"?"введение":"урок "+next):"Все доступные уроки отмечены";all("[data-lesson-link]").forEach(a=>{if(done.has(a.dataset.lessonLink)){a.dataset.complete="true";a.querySelector(".status").textContent="Пройдено"}})}const input=q("#rl-search");if(input){const rows=all("[data-vocab], [data-lesson-link]");input.addEventListener("input",()=>{const term=input.value.toLocaleLowerCase().trim();let count=0;rows.forEach(row=>{const match=!term||row.textContent.toLocaleLowerCase().includes(term);row.hidden=!match;if(match)count++});all(".rl-module").forEach(panel=>{const visible=Array.from(panel.querySelectorAll("[data-lesson-link]")).some(a=>!a.hidden);panel.hidden=!visible;if(term&&visible)panel.querySelector("details").open=true});const empty=q("#rl-no-results");if(empty)empty.hidden=count>0})}})();
+(function(){
+"use strict";
+const R=window.RuLao;if(!R)return;
+const {t,ready,lessons,element:el}=R,key="rulao-course-v3:completed",q=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const valid=new Set(lessons.map(x=>x.id));let saved=true,done=new Set();
+try{const d=JSON.parse(localStorage.getItem(key)||"[]");if(Array.isArray(d))done=new Set(d.filter(x=>valid.has(x)))}catch(e){saved=false}
+function persist(){try{localStorage.setItem(key,JSON.stringify([...done]));saved=true}catch(e){saved=false}}
+function link(x,home=false){const a=el("a",undefined,"lessonlink");a.href=R.url(x.path);a.dataset.lessonLink=x.id;a.dataset.ready=String(x.ready);a.append(el("span",x.id==="intro"?t("intro")+" · "+x.title:x.id+". "+x.title),el("span",x.ready?t("ready"):t("planned"),"status"));return a;}
+const program=q("#program");
+if(program){
+ const old=all("#program > section.panel");old.forEach(x=>x.remove());
+ const frag=document.createDocumentFragment(),intro=el("section",undefined,"panel");intro.append(link(lessons[0]));frag.append(intro);
+ for(const m of window.RuLaoCatalog.course.modules){const panel=el("section",undefined,"panel rl-module"),details=el("details"),div=el("div");details.open=m.id===1;details.append(el("summary",t("module",m)));lessons.filter(x=>x.module===m.id).forEach(x=>div.append(link(x)));details.append(div);panel.append(details);frag.append(panel)}
+ program.querySelector("#rl-no-results").before(frag);
+ const total=lessons.length-1,n=ready.filter(x=>x.id!=="intro").length;
+ const overview=q(".rl-dashboard-hero h1 + p");if(overview)overview.textContent=t("overview",{modules:window.RuLaoCatalog.course.modules.length,total});
+ const avail=program.querySelector("h2 + p");if(avail)avail.textContent=t("availability",{ready:n,total});
+}
+const dict=q(".rl-dictionary-table tbody");
+if(dict){const frag=document.createDocumentFragment();for(const x of R.vocab){const tr=el("tr");tr.dataset.vocab="";tr.dataset.lexiconId=x.id;const [lo,trans,translation,id]=R.row(x),c=el("td"),word=el("span",lo,"rl-word");word.lang="lo";c.append(word);const l=el("td"),a=el("a",id);a.href=R.url(lessons.find(v=>v.id===id).path);l.append(a);tr.append(c,el("td",trans),el("td",translation),l);frag.append(tr)}dict.replaceChildren(frag)}
+const finish=q(".rl-finish");if(finish){
+ const id=finish.dataset.lesson,b=q(".rl-mark"),st=q(".rl-mark-status");if(b&&st&&ready.some(x=>x.id===id)){const render=()=>{const yes=done.has(id);b.textContent=t(yes?"unmark":"mark");b.setAttribute("aria-pressed",String(yes));st.textContent=t(saved?(yes?"saved":"notMarked"):"storageError")};b.onclick=()=>{done.has(id)?done.delete(id):done.add(id);persist();render()};render()}
+ const index=lessons.findIndex(x=>x.id===id);
+ for(const nav of all("main nav.navigation")){const home=el("a",t("allLessons"));home.href=R.url("");const nodes=[home];for(const [other,label] of [[lessons[index-1],index===1?"previousIntro":"previous"],[lessons[index+1],"next"]])if(other){const a=el("a",index===0?other.id+" →":t(label));a.href=R.url(other.path);nodes.push(a)}nav.replaceChildren(...nodes)}
+}
+const progress=q("#rl-progress-bar");if(progress){const n=ready.filter(x=>x.id!=="intro"&&done.has(x.id)).length,total=lessons.length-1;progress.max=total;progress.value=n;q("#rl-progress-text").textContent=t("progressText",{done:n,total,ready:ready.filter(x=>x.id!=="intro").length});q("#rl-intro-state").textContent=t(done.has("intro")?"introDone":"introPending");const next=ready.find(x=>!done.has(x.id)),a=q("#rl-resume");a.href=next?R.url(next.path):"#program";a.textContent=next?t(next.id==="intro"?"resumeIntro":"resumeLesson",{id:next.id}):t("allDone");all("[data-lesson-link]").forEach(a=>{if(done.has(a.dataset.lessonLink)&&a.dataset.ready==="true"){a.dataset.complete="true";a.querySelector(".status").textContent=t("complete")}})}
+const input=q("#rl-search");if(input){const rows=all("[data-vocab], [data-lesson-link]");input.addEventListener("input",()=>{const term=input.value.toLocaleLowerCase().trim();let count=0;rows.forEach(row=>{const match=!term||row.textContent.toLocaleLowerCase().includes(term);row.hidden=!match;if(match)count++});all(".rl-module").forEach(panel=>{const visible=Array.from(panel.querySelectorAll("[data-lesson-link]")).some(a=>!a.hidden);panel.hidden=!visible;if(term&&visible)panel.querySelector("details").open=true});const empty=q("#rl-no-results");if(empty)empty.hidden=count>0})}
+})();
 /* Shared lesson navigation. Reading and exercises stay on the same document. */
 (function(){
   "use strict";
@@ -29,7 +56,7 @@
  if(!items.length)return;
  const checks=items.map(el=>{
    const hint=document.createElement("p");
-   hint.className="rl-scroll-note";hint.hidden=true;hint.textContent="Прокрутите вправо, чтобы увидеть весь материал →";
+   hint.className="rl-scroll-note";hint.hidden=true;hint.textContent=window.RuLao.t("scrollHint");
    el.before(hint);
    const hadTab=el.hasAttribute("tabindex");
    return ()=>{

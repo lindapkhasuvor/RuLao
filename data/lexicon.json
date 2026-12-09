@@ -1,0 +1,659 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "lex-0001",
+      "lao": "ກ ໄກ່",
+      "lesson": "1.5",
+      "locales": {
+        "ru": {
+          "transcription": "коа:` кай",
+          "translation": "Курица"
+        }
+      },
+      "legacyReviewKey": "ກ ໄກ່|1.5",
+      "image": "lessons/1-5/images/hen.webp"
+    },
+    {
+      "id": "lex-0002",
+      "lao": "ດ ເດັກ",
+      "lesson": "1.5",
+      "locales": {
+        "ru": {
+          "transcription": "доа:` дэкˇ",
+          "translation": "Ребёнок"
+        }
+      },
+      "legacyReviewKey": "ດ ເດັກ|1.5",
+      "image": "lessons/1-5/images/child.webp"
+    },
+    {
+      "id": "lex-0003",
+      "lao": "ຕ ຕາ",
+      "lesson": "1.5",
+      "locales": {
+        "ru": {
+          "transcription": "тоа:` та:`",
+          "translation": "Глаз"
+        }
+      },
+      "legacyReviewKey": "ຕ ຕາ|1.5",
+      "image": "lessons/1-5/images/eye.webp"
+    },
+    {
+      "id": "lex-0004",
+      "lao": "ບ ແບ້",
+      "lesson": "1.5",
+      "locales": {
+        "ru": {
+          "transcription": "боа:` бэа:^",
+          "translation": "Коза"
+        }
+      },
+      "legacyReviewKey": "ບ ແບ້|1.5",
+      "image": "lessons/1-5/images/goat.webp"
+    },
+    {
+      "id": "lex-0005",
+      "lao": "ກາ",
+      "lesson": "1.6",
+      "locales": {
+        "ru": {
+          "transcription": "ка:`",
+          "translation": "Ворона"
+        }
+      },
+      "legacyReviewKey": "ກາ|1.6",
+      "image": "lessons/1-6/images/crow.webp"
+    },
+    {
+      "id": "lex-0006",
+      "lao": "ຕາ",
+      "lesson": "1.6",
+      "locales": {
+        "ru": {
+          "transcription": "та:`",
+          "translation": "Глаз"
+        }
+      },
+      "legacyReviewKey": "ຕາ|1.6",
+      "image": "lessons/1-6/images/eye.webp"
+    },
+    {
+      "id": "lex-0007",
+      "lao": "ດີ",
+      "lesson": "1.6",
+      "locales": {
+        "ru": {
+          "transcription": "ди:`",
+          "translation": "Хороший, хорошо"
+        }
+      },
+      "legacyReviewKey": "ດີ|1.6",
+      "image": "lessons/1-6/images/good.webp"
+    },
+    {
+      "id": "lex-0008",
+      "lao": "ຕີ",
+      "lesson": "1.6",
+      "locales": {
+        "ru": {
+          "transcription": "ти:`",
+          "translation": "Бить, ударять"
+        }
+      },
+      "legacyReviewKey": "ຕີ|1.6",
+      "image": "lessons/1-6/images/hit.webp"
+    },
+    {
+      "id": "lex-0009",
+      "lao": "ບິ",
+      "lesson": "1.6",
+      "locales": {
+        "ru": {
+          "transcription": "биˇ",
+          "translation": "Разламывать, отламывать"
+        }
+      },
+      "legacyReviewKey": "ບິ|1.6",
+      "image": "lessons/1-6/images/break.webp"
+    },
+    {
+      "id": "lex-0010",
+      "lao": "ດູ",
+      "lesson": "1.6",
+      "locales": {
+        "ru": {
+          "transcription": "ду:`",
+          "translation": "Смотреть, наблюдать"
+        }
+      },
+      "legacyReviewKey": "ດູ|1.6",
+      "image": "lessons/1-6/images/look.webp"
+    },
+    {
+      "id": "lex-0011",
+      "lao": "ສະບາຍດີ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "саˇ-ба:й`-ди:`",
+          "translation": "Привет! / Здравствуйте!"
+        }
+      },
+      "legacyReviewKey": "ສະບາຍດີ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 0
+    },
+    {
+      "id": "lex-0012",
+      "lao": "ສະບາຍດີບໍ?",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "саˇ-ба:й`-ди:` боа:`?",
+          "translation": "Как дела?"
+        }
+      },
+      "legacyReviewKey": "ສະບາຍດີບໍ?|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 1
+    },
+    {
+      "id": "lex-0013",
+      "lao": "ເຈົ້າສະບາຍດີບໍ?",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "тьау^ саˇ-ба:й`-ди:` боа:`?",
+          "translation": "Как у тебя дела?"
+        }
+      },
+      "legacyReviewKey": "ເຈົ້າສະບາຍດີບໍ?|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 2
+    },
+    {
+      "id": "lex-0014",
+      "lao": "ຂ້ອຍສະບາຍດີ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кхоа:й↓ саˇ-ба:й`-ди:`",
+          "translation": "У меня всё хорошо."
+        }
+      },
+      "legacyReviewKey": "ຂ້ອຍສະບາຍດີ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 3
+    },
+    {
+      "id": "lex-0015",
+      "lao": "ຂ້ອຍສະບາຍດີ, ຂອບໃຈ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кхоа:й↓ саˇ-ба:й`-ди:`, кхоа:п↓ тьай`",
+          "translation": "У меня всё хорошо, спасибо."
+        }
+      },
+      "legacyReviewKey": "ຂ້ອຍສະບາຍດີ, ຂອບໃຈ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 4
+    },
+    {
+      "id": "lex-0016",
+      "lao": "ແລ້ວເຈົ້າເດ?",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "лэа:у^ тьау^ дэ:`?",
+          "translation": "А у тебя? / А у вас?"
+        }
+      },
+      "legacyReviewKey": "ແລ້ວເຈົ້າເດ?|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 5
+    },
+    {
+      "id": "lex-0017",
+      "lao": "ຂ້ອຍສະບາຍດີຫຼາຍ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кхоа:й↓ саˇ-ба:й`-ди:` ла:йˇ",
+          "translation": "У меня всё отлично."
+        }
+      },
+      "legacyReviewKey": "ຂ້ອຍສະບາຍດີຫຼາຍ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 6
+    },
+    {
+      "id": "lex-0018",
+      "lao": "ຂອບໃຈ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кхоа:п↓ тьай`",
+          "translation": "Спасибо."
+        }
+      },
+      "legacyReviewKey": "ຂອບໃຈ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 7
+    },
+    {
+      "id": "lex-0019",
+      "lao": "ຂອບໃຈຫຼາຍ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кхоа:п↓ тьай` ла:йˇ",
+          "translation": "Большое спасибо."
+        }
+      },
+      "legacyReviewKey": "ຂອບໃຈຫຼາຍ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 8
+    },
+    {
+      "id": "lex-0020",
+      "lao": "ຂອບໃຈຫຼາຍໆ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кхоа:п↓ тьай` ла:йˇ ла:йˇ",
+          "translation": "Большое спасибо! (усиленно)"
+        }
+      },
+      "legacyReviewKey": "ຂອບໃຈຫຼາຍໆ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 9
+    },
+    {
+      "id": "lex-0021",
+      "lao": "ບໍ່ເປັນຫຍັງ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "боа: пэн` нянгˇ",
+          "translation": "Не за что. / Ничего страшного."
+        }
+      },
+      "legacyReviewKey": "ບໍ່ເປັນຫຍັງ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 10
+    },
+    {
+      "id": "lex-0022",
+      "lao": "ຂໍໂທດເດີ້",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кхоа:ˇ тхо:т^ дыэ:^",
+          "translation": "Извини. / Простите."
+        }
+      },
+      "legacyReviewKey": "ຂໍໂທດເດີ້|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 11
+    },
+    {
+      "id": "lex-0023",
+      "lao": "ບໍ່, ຂອບໃຈ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "боа:, кхоа:п↓ тьай`",
+          "translation": "Нет, спасибо."
+        }
+      },
+      "legacyReviewKey": "ບໍ່, ຂອບໃຈ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 12
+    },
+    {
+      "id": "lex-0024",
+      "lao": "ລາກ່ອນ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "ла:´ коа:н",
+          "translation": "До свидания."
+        }
+      },
+      "legacyReviewKey": "ລາກ່ອນ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 13
+    },
+    {
+      "id": "lex-0025",
+      "lao": "ພົບກັນໃໝ່",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "пхоп^ кан` май",
+          "translation": "Увидимся."
+        }
+      },
+      "legacyReviewKey": "ພົບກັນໃໝ່|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 14
+    },
+    {
+      "id": "lex-0026",
+      "lao": "ແລ້ວພົບກັນໃໝ່",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "лэа:у^ пхоп^ кан` май",
+          "translation": "До новой встречи."
+        }
+      },
+      "legacyReviewKey": "ແລ້ວພົບກັນໃໝ່|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 15
+    },
+    {
+      "id": "lex-0027",
+      "lao": "ໄປກ່ອນເດີ້",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "пай` коа:н дыэ:^",
+          "translation": "Ну, я пойду."
+        }
+      },
+      "legacyReviewKey": "ໄປກ່ອນເດີ້|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 16
+    },
+    {
+      "id": "lex-0028",
+      "lao": "ໄປດີ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "пай` ди:`",
+          "translation": "Счастливо!"
+        }
+      },
+      "legacyReviewKey": "ໄປດີ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 17
+    },
+    {
+      "id": "lex-0029",
+      "lao": "ໂຊກດີເດີ້",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "со:к^ ди:` дыэ:^",
+          "translation": "Удачи! / Всего хорошего!"
+        }
+      },
+      "legacyReviewKey": "ໂຊກດີເດີ້|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 18
+    },
+    {
+      "id": "lex-0030",
+      "lao": "ພົບກັນໃໝ່ມື້ອື່ນ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "пхоп^ кан` май мы:^ ы:н",
+          "translation": "Увидимся завтра!"
+        }
+      },
+      "legacyReviewKey": "ພົບກັນໃໝ່ມື້ອື່ນ|1.7",
+      "groups": [
+        "17-cards"
+      ],
+      "legacyLessonCardIndex": 19
+    },
+    {
+      "id": "lex-0031",
+      "lao": "ສະບາຍ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "саˇ-ба:й`",
+          "translation": "Комфортно, благополучно"
+        }
+      },
+      "legacyReviewKey": "ສະບາຍ|1.7"
+    },
+    {
+      "id": "lex-0032",
+      "lao": "ດີ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "ди:`",
+          "translation": "Хорошо, хороший"
+        }
+      },
+      "legacyReviewKey": "ດີ|1.7"
+    },
+    {
+      "id": "lex-0033",
+      "lao": "ຫຼາຍ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "ла:йˇ",
+          "translation": "Много, очень"
+        }
+      },
+      "legacyReviewKey": "ຫຼາຍ|1.7"
+    },
+    {
+      "id": "lex-0034",
+      "lao": "ໄປ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "пай`",
+          "translation": "Идти, ехать"
+        }
+      },
+      "legacyReviewKey": "ໄປ|1.7"
+    },
+    {
+      "id": "lex-0035",
+      "lao": "ກ່ອນ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "коа:н",
+          "translation": "Сначала, прежде"
+        }
+      },
+      "legacyReviewKey": "ກ່ອນ|1.7"
+    },
+    {
+      "id": "lex-0036",
+      "lao": "ພົບ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "пхоп^",
+          "translation": "Встречать"
+        }
+      },
+      "legacyReviewKey": "ພົບ|1.7"
+    },
+    {
+      "id": "lex-0037",
+      "lao": "ກັນ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кан`",
+          "translation": "Друг друга"
+        }
+      },
+      "legacyReviewKey": "ກັນ|1.7"
+    },
+    {
+      "id": "lex-0038",
+      "lao": "ໃໝ່",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "май",
+          "translation": "Новый; снова"
+        }
+      },
+      "legacyReviewKey": "ໃໝ່|1.7"
+    },
+    {
+      "id": "lex-0039",
+      "lao": "ຂ້ອຍ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "кхоа:й↓",
+          "translation": "Я"
+        }
+      },
+      "legacyReviewKey": "ຂ້ອຍ|1.7"
+    },
+    {
+      "id": "lex-0040",
+      "lao": "ເຈົ້າ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "тьау^",
+          "translation": "Ты, вы"
+        }
+      },
+      "legacyReviewKey": "ເຈົ້າ|1.7"
+    },
+    {
+      "id": "lex-0041",
+      "lao": "ມື້ອື່ນ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "мы:^ ы:н",
+          "translation": "Завтра"
+        }
+      },
+      "legacyReviewKey": "ມື້ອື່ນ|1.7"
+    },
+    {
+      "id": "lex-0042",
+      "lao": "ໄວໆ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "вай´ вай´",
+          "translation": "Быстро, скорее"
+        }
+      },
+      "legacyReviewKey": "ໄວໆ|1.7"
+    },
+    {
+      "id": "lex-0043",
+      "lao": "ເດີ້",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "дыэ:^",
+          "translation": "Смягчающая частица"
+        }
+      },
+      "legacyReviewKey": "ເດີ້|1.7"
+    },
+    {
+      "id": "lex-0044",
+      "lao": "ເດ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "дэ:`",
+          "translation": "Частица встречного вопроса"
+        }
+      },
+      "legacyReviewKey": "ເດ|1.7"
+    },
+    {
+      "id": "lex-0045",
+      "lao": "ບໍ",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "боа:`",
+          "translation": "Вопросительная частица"
+        }
+      },
+      "legacyReviewKey": "ບໍ|1.7"
+    },
+    {
+      "id": "lex-0046",
+      "lao": "ບໍ່",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "боа:",
+          "translation": "Нет, не; также в вопросах"
+        }
+      },
+      "legacyReviewKey": "ບໍ່|1.7"
+    },
+    {
+      "id": "lex-0047",
+      "lao": "ສະບາຍດີບໍ່?",
+      "lesson": "1.7",
+      "locales": {
+        "ru": {
+          "transcription": "саˇ-ба:й`-ди:` боа:?",
+          "translation": "Как дела? (вариант написания)"
+        }
+      },
+      "legacyReviewKey": "ສະບາຍດີບໍ່?|1.7"
+    }
+  ]
+}
