@@ -21,3 +21,26 @@
   window.addEventListener("load",request,{once:true});
   request();
 })();
+
+/* Announce horizontal scrolling only when a table or detail figure needs it. */
+(function(){
+ "use strict";
+ const items=[...document.querySelectorAll(".rl-responsive-table,.rl-table,.rl-pdf-tone-table,.rl-detail-figure .rl-pdf-scroll")];
+ if(!items.length)return;
+ const checks=items.map(el=>{
+   const hint=document.createElement("p");
+   hint.className="rl-scroll-note";hint.hidden=true;hint.textContent="Прокрутите вправо, чтобы увидеть весь материал →";
+   el.before(hint);
+   const hadTab=el.hasAttribute("tabindex");
+   return ()=>{
+     const scroll=el.scrollWidth>el.clientWidth+2;
+     hint.hidden=!scroll;
+     if(scroll){if(!hadTab)el.tabIndex=0;if(!el.hasAttribute("role"))el.setAttribute("role","region");if(!el.hasAttribute("aria-label"))el.setAttribute("aria-label","Прокручиваемый учебный материал");}
+     else if(!hadTab)el.removeAttribute("tabindex");
+   };
+ });
+ function check(){checks.forEach(fn=>fn());}
+ if("ResizeObserver" in window){const observer=new ResizeObserver(check);items.forEach(el=>observer.observe(el));}
+ window.addEventListener("resize",check);window.addEventListener("load",check,{once:true});
+ if(document.fonts)document.fonts.ready.then(check);check();
+})();

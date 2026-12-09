@@ -172,3 +172,19 @@ body{font-family:"RuLao Looped","Noto Sans",Arial,sans-serif}
   }
   @media(forced-colors:active){.rl-print-lesson .rl-jump a[aria-current="location"]{border:2px solid currentColor}}
 }
+
+/* Reusable illustrated vocabulary and paired reading examples. */
+@media screen{
+ .rl-illustrated-word{display:grid;grid-template-columns:minmax(84px,1fr) minmax(0,2fr);gap:clamp(.7rem,3vw,1.1rem);align-items:center;margin:1rem 0;padding:0 0 1rem;border-bottom:1px solid var(--rl-line)}
+ .rl-illustrated-word img{display:block;width:100%;height:auto;max-width:180px;aspect-ratio:1;object-fit:contain;border-radius:8px}
+ .rl-illustrated-word .rl-study-phrase{margin:0}
+ .rl-word-note{font-size:.9rem;line-height:1.4;color:var(--rl-muted)}
+ .rl-reading-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:1rem 0}
+ .rl-reading-example{background:var(--pale);border-radius:8px;text-align:center;padding:.5rem;min-width:0}
+ .rl-reading-example span{display:block;color:var(--rl-muted);line-height:1.5;font-size:1rem}
+ .rl-reading-example span[lang=lo]{font-size:1.85rem;line-height:1.55;color:var(--blue)}
+ @media(min-width:620px){.rl-reading-examples{grid-template-columns:repeat(4,minmax(0,1fr))}}
+ .rl-scroll-note{font-size:.82rem;color:var(--rl-muted);margin:.3rem 0 -.5rem}
+ .rl-responsive-table:focus-visible,.rl-table:focus-visible,.rl-pdf-tone-table:focus-visible,.rl-pdf-scroll:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+}
+@media print{.rl-scroll-note{display:none!important}}
