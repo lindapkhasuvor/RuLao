@@ -83,3 +83,6 @@ body{font-family:"RuLao Looped","Noto Sans",Arial,sans-serif}
     .rl-key-term, .rl-theory-section mark, .rl-approved-theory mark { text-decoration:underline; }
   }
 }
+
+/* Keep an odd final dashboard item balanced at desktop widths. */
+@media screen and (min-width:760px){.rl-dashboard-link:nth-last-child(2):nth-child(even){border-bottom:1px solid #eef0f3}.rl-dashboard-link:last-child:nth-child(odd){grid-column:1 / -1}}
