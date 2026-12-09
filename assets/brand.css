@@ -39,3 +39,15 @@ footer{background:var(--brand-navy);color:var(--brand-ivory)}
 footer a{color:var(--brand-lilac)}
 @media(max-width:480px){header .brand::before{flex-basis:100%}}
 }
+
+@media screen{
+.rl-dashboard-hero{position:relative;overflow:hidden;min-height:220px;display:flex;flex-direction:column;justify-content:center;padding-right:clamp(24px,30%,240px)!important}
+.rl-dashboard-hero::after{content:"ພາສາລາວ";position:absolute;right:clamp(15px,4vw,40px);top:50%;transform:translateY(-50%);font-size:clamp(2rem,7vw,4rem);color:var(--brand-gold);font-family:"RuLao Looped",sans-serif;pointer-events:none;opacity:.32}
+.rl-dashboard-hero .rl-hero-brand{font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em}
+.rl-dashboard-hero .actions{position:relative;z-index:1}
+.rl-dashboard-hero h1{position:relative;z-index:1}
+@media(max-width:560px){.rl-dashboard-hero{padding-right:24px!important;min-height:180px}.rl-dashboard-hero::after{top:auto;bottom:8px;right:12px;transform:none;font-size:2rem;opacity:.18}}
+.rl-dashboard-link:focus-visible{outline-offset:3px}
+.rl-hero-start:hover{background:#cbc4dc}
+.rl-global a:hover{text-decoration:underline}
+}
