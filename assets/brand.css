@@ -52,4 +52,12 @@ footer a{color:var(--brand-lilac)}
 .rl-global a:hover{text-decoration:underline}
 }
 
-@media screen{header .brand::before{background:url("laosawan-emblem.svg") no-repeat left center / 40px 46px;min-height:46px;display:flex;align-items:center;padding-left:50px;box-sizing:border-box} }
+/* Detailed owner-supplied emblem, responsive lockup. */
+@media screen{
+ header .brand::before{background:url("laosawan-emblem.svg") no-repeat left center / auto 100%;min-height:96px;display:flex;align-items:center;padding-left:96px;box-sizing:border-box;font-family:Georgia,serif;font-size:1.4rem;font-weight:500;letter-spacing:.015em}
+ header .brand{column-gap:1.4rem;row-gap:.6rem}
+ header .brand .logo{font-size:clamp(1.7rem,4vw,2.25rem)}
+ @media(max-width:600px){header .brand::before{min-height:76px;padding-left:76px;font-size:1.22rem;flex-basis:100%}}
+ @media(max-width:360px){header .brand::before{min-height:68px;padding-left:68px;font-size:1.1rem}}
+}
+
