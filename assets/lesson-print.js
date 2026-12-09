@@ -1,0 +1,1 @@
+(function(){"use strict";document.querySelectorAll(".rl-print-button").forEach(b=>b.addEventListener("click",async()=>{if(document.fonts&&document.fonts.ready)await document.fonts.ready;const images=[...document.querySelectorAll("#theory img")];await Promise.all(images.map(i=>{i.loading="eager";return i.decode?i.decode().catch(()=>{}):Promise.resolve()}));window.print()}))})();
