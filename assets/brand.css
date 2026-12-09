@@ -61,3 +61,13 @@ footer a{color:var(--brand-lilac)}
  @media(max-width:360px){header .brand::before{min-height:68px;padding-left:68px;font-size:1.1rem}}
 }
 
+
+@media screen{
+body:has(.sheet){background:var(--brand-ivory)}
+.sheet{background:#fff;margin-block:1rem;border:1px solid var(--rl-line);border-radius:10px}
+.sheet h1,.sheet h2{color:var(--brand-navy)}
+.tools{background:var(--brand-navy);color:var(--brand-ivory)}
+.tools a{color:var(--brand-lilac)}
+.rl-downloads a{background:var(--brand-lilac);color:var(--brand-navy);border-color:var(--brand-blue)}
+.rl-lao-choice .rl-lao-summary:focus-visible,.rl-lao-choice .rl-lao-option:focus-visible{outline-color:var(--brand-blue)}
+}
