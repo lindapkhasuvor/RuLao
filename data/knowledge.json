@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "policy": {
+    "ru": "Ознакомление не равно самостоятельному чтению. В заданиях на чтение требовать только ранее введённые или изучаемые в этом уроке знаки и правила; готовые фразы можно изучать с транскрипцией. Не требовать вычисления тонов до изучения правил."
+  },
+  "lessons": [
+    {
+      "lesson": "intro",
+      "skills": [
+        {
+          "id": "writing.overview",
+          "level": "exposure",
+          "description": {
+            "ru": "Общие особенности письменности, тонов, долготы, грамматики и диалектов."
+          }
+        }
+      ]
+    },
+    {
+      "lesson": "1.1",
+      "skills": [
+        {
+          "id": "phonetics.consonants",
+          "level": "exposure",
+          "description": {
+            "ru": "Звуки, буквы, артикуляция и группы согласных."
+          }
+        },
+        {
+          "id": "phonetics.aspiration",
+          "level": "practice",
+          "description": {
+            "ru": "Различение придыхательных и непридыхательных согласных; знакомство с непривычными звуками."
+          }
+        }
+      ]
+    },
+    {
+      "lesson": "1.2",
+      "skills": [
+        {
+          "id": "phonetics.vowels",
+          "level": "exposure",
+          "description": {
+            "ru": "Девять основных гласных и знакомство с дифтонгами."
+          }
+        },
+        {
+          "id": "phonetics.length",
+          "level": "practice",
+          "description": {
+            "ru": "Различение кратких и долгих гласных без требования знать все письменные знаки."
+          }
+        }
+      ]
+    },
+    {
+      "lesson": "1.3",
+      "skills": [
+        {
+          "id": "tones.six",
+          "level": "exposure",
+          "description": {
+            "ru": "Шесть контуров и обозначений учебной модели Lao Express."
+          },
+          "contours": [
+            33,
+            22,
+            34,
+            215,
+            451,
+            31
+          ],
+          "signs": [
+            "",
+            "`",
+            "´",
+            "ˇ",
+            "^",
+            "↓"
+          ]
+        },
+        {
+          "id": "tones.graph",
+          "level": "practice",
+          "description": {
+            "ru": "Узнавание контуров и различение тона, долготы и громкости; не вычисление тонов."
+          }
+        }
+      ]
+    },
+    {
+      "lesson": "1.4",
+      "skills": [
+        {
+          "id": "writing.positions",
+          "level": "practice",
+          "description": {
+            "ru": "Расположение гласных относительно согласной, состав слога."
+          }
+        },
+        {
+          "id": "writing.classes",
+          "level": "exposure",
+          "description": {
+            "ru": "Три класса согласных, отличие класса от тона, знакомство с тоновыми знаками."
+          }
+        }
+      ]
+    },
+    {
+      "lesson": "1.5",
+      "skills": [
+        {
+          "id": "writing.mid.initial",
+          "level": "practice",
+          "description": {
+            "ru": "Четыре согласные среднего класса."
+          },
+          "symbols": [
+            "ກ",
+            "ດ",
+            "ຕ",
+            "ບ"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson": "1.6",
+      "skills": [
+        {
+          "id": "writing.vowels.initial",
+          "level": "practice",
+          "description": {
+            "ru": "Шесть кратких и долгих гласных знаков."
+          },
+          "symbols": [
+            "ະ",
+            "າ",
+            "ິ",
+            "ີ",
+            "ຸ",
+            "ູ"
+          ]
+        },
+        {
+          "id": "reading.open.initial",
+          "level": "practice",
+          "description": {
+            "ru": "Чтение изученных открытых слогов с готовой транскрипцией и тоном; без вычисления тона."
+          }
+        }
+      ]
+    },
+    {
+      "lesson": "1.7",
+      "skills": [
+        {
+          "id": "communication.greetings",
+          "level": "practice",
+          "description": {
+            "ru": "Готовые приветствия, благодарность, извинения и прощание; незнакомые буквы не требуются для самостоятельного чтения."
+          }
+        },
+        {
+          "id": "grammar.pronouns.context",
+          "level": "exposure",
+          "description": {
+            "ru": "Местоимения в готовых выражениях и возможность опущения по контексту."
+          }
+        }
+      ]
+    }
+  ],
+  "notYet": [
+    "tones.calculation",
+    "reading.unstudied-symbols",
+    "grammar.pronouns.systematic"
+  ]
+}

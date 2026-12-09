@@ -48,6 +48,8 @@
     "backupSuccess": "Прогресс загружен.",
     "backupError": "Не удалось загрузить прогресс. Проверьте файл.",
     "backupDownloaded": "Файл прогресса подготовлен.",
-    "backupEmpty": "Пока нет сохранённых данных."
+    "backupEmpty": "Пока нет сохранённых данных.",
+    "writingMaterials": "{id} · Прописи",
+    "interactiveWriting": "{id} · Интерактивные прописи"
   }
 }

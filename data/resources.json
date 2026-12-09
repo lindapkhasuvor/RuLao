@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "id": "img-lex-0001",
+      "lexiconId": "lex-0001",
+      "path": "lessons/1-5/images/hen.webp",
+      "dimensions": [
+        495,
+        330
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0002",
+      "lexiconId": "lex-0002",
+      "path": "lessons/1-5/images/child.webp",
+      "dimensions": [
+        495,
+        330
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0003",
+      "lexiconId": "lex-0003",
+      "path": "lessons/1-5/images/eye.webp",
+      "dimensions": [
+        495,
+        330
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0004",
+      "lexiconId": "lex-0004",
+      "path": "lessons/1-5/images/goat.webp",
+      "dimensions": [
+        495,
+        330
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0005",
+      "lexiconId": "lex-0005",
+      "path": "lessons/1-6/images/crow.webp",
+      "dimensions": [
+        508,
+        508
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0006",
+      "lexiconId": "lex-0006",
+      "path": "lessons/1-6/images/eye.webp",
+      "dimensions": [
+        508,
+        508
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0007",
+      "lexiconId": "lex-0007",
+      "path": "lessons/1-6/images/good.webp",
+      "dimensions": [
+        508,
+        508
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0008",
+      "lexiconId": "lex-0008",
+      "path": "lessons/1-6/images/hit.webp",
+      "dimensions": [
+        508,
+        508
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0009",
+      "lexiconId": "lex-0009",
+      "path": "lessons/1-6/images/break.webp",
+      "dimensions": [
+        508,
+        508
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    },
+    {
+      "id": "img-lex-0010",
+      "lexiconId": "lex-0010",
+      "path": "lessons/1-6/images/look.webp",
+      "dimensions": [
+        508,
+        508
+      ],
+      "status": "published",
+      "attribution": "См. утверждённые источники урока; проверить отдельную атрибуцию перед международной публикацией."
+    }
+  ],
+  "audio": {
+    "manifestPattern": "lessons/{id-path}/audio/index.json",
+    "status": "Запись отложена; только проверенные MP3."
+  },
+  "sources": [
+    {
+      "id": "source-lao-express",
+      "title": "Lao Express",
+      "url": "https://www.academia.edu/7372044/Lao_express",
+      "scope": [
+        "1.3",
+        "1.6",
+        "1.7"
+      ]
+    },
+    {
+      "id": "source-seasite",
+      "title": "Northern Illinois University, SEAsite: Spoken Lao",
+      "url": "https://seasite.niu.edu/lao/",
+      "scope": [
+        "1.7"
+      ]
+    }
+  ]
+}

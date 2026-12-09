@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "toneModel": {
+    "id": "lao-express-six",
+    "source": "Lao Express, с. 58–61; модель утверждена в docs/PRACTICE.md",
+    "status": "учебная модель; произношение проверить с носителем",
+    "tones": [
+      {
+        "id": "mid",
+        "contour": 33,
+        "mark": "",
+        "labels": {
+          "ru": "Средний"
+        }
+      },
+      {
+        "id": "low",
+        "contour": 22,
+        "mark": "`",
+        "labels": {
+          "ru": "Низкий"
+        }
+      },
+      {
+        "id": "high",
+        "contour": 34,
+        "mark": "´",
+        "labels": {
+          "ru": "Высокий"
+        }
+      },
+      {
+        "id": "rising",
+        "contour": 215,
+        "mark": "ˇ",
+        "labels": {
+          "ru": "Восходящий"
+        }
+      },
+      {
+        "id": "falling",
+        "contour": 451,
+        "mark": "^",
+        "labels": {
+          "ru": "Падающий"
+        }
+      },
+      {
+        "id": "descending",
+        "contour": 31,
+        "mark": "↓",
+        "labels": {
+          "ru": "Нисходящий"
+        }
+      }
+    ]
+  },
+  "writing": {
+    "consonants": [
+      {
+        "id": "c-ko",
+        "symbol": "ກ",
+        "class": "mid",
+        "introduced": "1.5"
+      },
+      {
+        "id": "c-do",
+        "symbol": "ດ",
+        "class": "mid",
+        "introduced": "1.5"
+      },
+      {
+        "id": "c-to",
+        "symbol": "ຕ",
+        "class": "mid",
+        "introduced": "1.5"
+      },
+      {
+        "id": "c-bo",
+        "symbol": "ບ",
+        "class": "mid",
+        "introduced": "1.5"
+      }
+    ],
+    "vowels": [
+      {
+        "id": "v-a-short",
+        "symbol": "ະ",
+        "length": "short",
+        "introduced": "1.6"
+      },
+      {
+        "id": "v-a-long",
+        "symbol": "າ",
+        "length": "long",
+        "introduced": "1.6"
+      },
+      {
+        "id": "v-i-short",
+        "symbol": "ິ",
+        "length": "short",
+        "introduced": "1.6"
+      },
+      {
+        "id": "v-i-long",
+        "symbol": "ີ",
+        "length": "long",
+        "introduced": "1.6"
+      },
+      {
+        "id": "v-u-short",
+        "symbol": "ຸ",
+        "length": "short",
+        "introduced": "1.6"
+      },
+      {
+        "id": "v-u-long",
+        "symbol": "ູ",
+        "length": "long",
+        "introduced": "1.6"
+      }
+    ]
+  }
+}

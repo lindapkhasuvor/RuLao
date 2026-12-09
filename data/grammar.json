@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "grammar-pronoun-omission",
+      "introduced": "1.7",
+      "level": "exposure",
+      "source": "lessons/1-7/index.html",
+      "locales": {
+        "ru": {
+          "description": "Местоимения «я» и «ты» можно опускать, когда из ситуации понятно, о ком идёт речь."
+        }
+      }
+    }
+  ],
+  "planned": [
+    {
+      "lesson": "1.8",
+      "id": "grammar-personal-pronouns"
+    },
+    {
+      "lesson": "1.9",
+      "id": "grammar-basic-sentence"
+    }
+  ]
+}
