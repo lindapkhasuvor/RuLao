@@ -1,6 +1,8 @@
 {
   "locale": "ru",
   "strings": {
+    "heroStart": "Начать обучение",
+    "heroContinue": "Продолжить обучение",
     "course": "Курс",
     "allLessons": "Все уроки",
     "dictionary": "Словарь",
