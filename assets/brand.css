@@ -83,3 +83,11 @@ body:has(.sheet){background:var(--brand-ivory)}
  main .rl-table,main .rl-responsive-table,main .rl-pdf-tone-table{min-width:0;max-width:100%}
  @media(max-width:480px){header .brand::before{font-size:clamp(1rem,4.5vw,1.22rem);white-space:normal}main .navigation{gap:8px 14px}main .rl-jump{width:100%}}
 }
+
+@media screen{
+ main.wrap{max-width:min(900px,100%)}
+ main :is(p,li,a,figcaption,legend){overflow-wrap:anywhere;word-break:normal}
+ main :is(.panel,.rl-approved-theory,.rl-approved-body,.rl-pdf-section,.rl-quiz,.rl-class-grid,.rl-picture-grid,.rl-dialogue){min-width:0;max-width:100%}
+ main :is(.rl-class-grid,.rl-picture-grid,.rl-dialogue)>*{min-width:0}
+ main :is(input,select,textarea,button,fieldset){max-width:100%;min-width:0}
+}
