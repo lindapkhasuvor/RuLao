@@ -102,3 +102,5 @@
   .rl-summary-section{background:#fff;border-color:#c8d4e3}
   .rl-summary-section>.rl-pdf-heading:first-child{margin-bottom:1rem!important}
 }
+
+@media screen{.rl-approved-body .rl-pdf-section h1,.rl-approved-body .rl-pdf-section h2,.rl-approved-body .rl-pdf-section h3{color:var(--brand-navy,#182E46)!important}}
