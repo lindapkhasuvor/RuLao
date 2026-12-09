@@ -11,3 +11,11 @@
  .rl-print-lesson>.eyebrow::before{content:"Laosawan Education · ";color:#182E46;font-weight:700}
  .rl-print-lesson .rl-table th,.rl-print-lesson .rl-reading-table th{background:#F5F4EF;color:#182E46}
 }
+
+/* Shared print components, excluding semantic diagrams and letter classes. */
+.rl-formula,.rl-source-note,.rl-source-cards>div{background:#F5F4EF}
+.rl-source-note{border-left-color:#C9AD78}
+.rl-approved-tone-table th,.rl-approved-tone-card h3,.rl-approved-tone-example,.rl-approved-word-grid .rl-word,.rl-source-sign-table th{color:#182E46}
+.rl-approved-tone-table tr:nth-child(odd) td{background:#F5F4EF}
+.rl-print-button{background:#426B88}
+@media print{.rl-print-lesson>.eyebrow{border-color:#C9AD78;color:#182E46!important}.rl-print-lesson .rl-formula{background:#F5F4EF}}
