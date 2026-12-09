@@ -181,3 +181,7 @@
 .rl-native-letter-info p span[lang=lo]{font-size:1.35rem;line-height:1.5}
 @media screen and (max-width:480px){.rl-letter-name-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rl-native-letter-card{padding:10px;gap:8px}}
 @media print{.rl-native-letter-card,.rl-letter-name-grid{break-inside:avoid}.rl-native-letter-card>img{height:28mm}}
+
+/* Native readable training examples, never rasterized text. */
+.rl-native-example{box-sizing:border-box;background:#F5F4EF;border-left:3px solid #C9AD78;border-radius:0 8px 8px 0;padding:12px 14px;margin:12px 0;color:#252525;font-size:1rem;line-height:1.65;min-width:0;max-width:100%}.rl-native-example p{font-size:1rem;line-height:1.65;margin:0;overflow-wrap:anywhere}.rl-native-example .rl-native-example-pairs{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:8px;color:#182E46}.rl-native-example-pairs strong{white-space:nowrap;font-size:1rem}
+@media print{.rl-native-example{break-inside:avoid}.rl-native-example p,.rl-native-example-pairs strong{font-size:11pt}}
