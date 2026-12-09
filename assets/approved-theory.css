@@ -144,3 +144,15 @@
  .rl-print-lesson .rl-approved-body .rl-pdf-section thead th{background:#B8AECF!important;color:#182E46!important}
  .rl-print-lesson .rl-approved-body .rl-pdf-section .rl-pdf-text{color:#252525}
 }
+
+/* Responsive figures: fit the reading column, never force a 430px canvas. */
+@media screen{
+ .rl-approved-body,.rl-pdf-section,.rl-pdf-columns,.rl-pdf-figure,.rl-pdf-scroll{min-width:0;max-width:100%}
+ .rl-pdf-section .rl-pdf-figure.rl-detail-figure .rl-pdf-scroll>svg,.rl-pdf-section .rl-pdf-scroll>svg{display:block;width:100%;min-width:0!important;max-width:100%!important;height:auto}
+ .rl-pdf-section .rl-pdf-scroll{overflow:visible}
+ .rl-pdf-figure>.rl-scroll-note{display:none}
+}
+.rl-concept-card{background:#F5F4EF;border-left:3px solid #C9AD78;padding:.75em 1em;margin:.65em 0;border-radius:6px;overflow-wrap:normal}
+.rl-concept-card strong{display:block;color:#182E46}
+.rl-concept-card p{margin:.2em 0 0;color:#252525;line-height:1.5}
+@media print{.rl-concept-card{break-inside:avoid}}
