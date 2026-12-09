@@ -51,3 +51,5 @@ footer a{color:var(--brand-lilac)}
 .rl-hero-start:hover{background:#cbc4dc}
 .rl-global a:hover{text-decoration:underline}
 }
+
+@media screen{header .brand::before{background:url("laosawan-emblem.svg") no-repeat left center / 40px 46px;min-height:46px;display:flex;align-items:center;padding-left:50px;box-sizing:border-box} }
