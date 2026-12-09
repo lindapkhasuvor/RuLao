@@ -13,6 +13,9 @@ function validate(d){
  for(const item of d.entries){
   if(!Array.isArray(item)||item.length!==2||!allowed(item[0])||seen.has(item[0])||typeof item[1]!=="string"||item[1].length>maxSize)throw Error("entry");
   seen.add(item[0]);const v=JSON.parse(item[1]);if(!plain(v))throw Error("value");
+  if(item[0].startsWith("rulao-v4:")&&item[0]!=="rulao-v4:17-cards"&&(!v||typeof v!=="object"||Array.isArray(v)))throw Error("exercise");
+  if(item[0]==="rulao-v2-intro"&&v!==1)throw Error("intro");
+  if(["rulao-v2-1-1","rulao-progress-v02"].includes(item[0])&&(!v||typeof v!=="object"||Array.isArray(v)))throw Error("legacy");
   if(item[0]==="rulao-course-v3:completed"&&(!Array.isArray(v)||!v.every(x=>typeof x==="string"&&lessonIds.has(x))))throw Error("lesson");
   if(item[0]==="rulao-review-v1"&&(!Array.isArray(v)||!v.every(x=>typeof x==="string")))throw Error("cards");
   if(item[0]==="rulao-v4:17-cards"&&(!Array.isArray(v)||!v.every(x=>Number.isInteger(x)&&x>=0&&x<20)))throw Error("cards");
