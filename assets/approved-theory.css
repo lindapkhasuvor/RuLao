@@ -104,3 +104,32 @@
 }
 
 @media screen{.rl-approved-body .rl-pdf-section h1,.rl-approved-body .rl-pdf-section h2,.rl-approved-body .rl-pdf-section h3{color:var(--brand-navy,#182E46)!important}}
+
+/* Branded HTML print edition; archived original page images remain available as source assets. */
+@media print{
+ @page{size:A4;margin:15mm 14mm}
+ .rl-print-lesson:has(.rl-approved-print){width:auto!important;max-width:none!important}
+ .rl-print-lesson:has(.rl-approved-print)>.eyebrow{display:block!important}
+ .rl-approved-body{display:block!important}
+ .rl-print-lesson:has(.rl-approved-print) > h1{display:none!important}
+ .rl-approved-print{display:none!important}
+ .rl-approved-body .rl-pdf-section{padding:0!important;margin:0 0 10pt!important;border:0!important;border-radius:0!important;background:white!important;break-inside:auto}
+ .rl-approved-body .rl-pdf-section :is(h1,h2,h3){color:#182E46!important;break-after:avoid}
+ .rl-approved-body .rl-pdf-section h1{font-size:22pt!important}
+ .rl-approved-body .rl-pdf-section h2{font-size:15pt!important}
+ .rl-approved-body .rl-pdf-section h3{font-size:12pt!important}
+ .rl-pdf-text,.rl-pdf-bullet{color:#252525;overflow-wrap:normal;line-height:1.5}
+ .rl-pdf-caption,.rl-phrase-transcription{color:#465568}
+ .rl-pdf-section .rl-pdf-scroll,.rl-responsive-table{overflow:visible!important}
+ .rl-pdf-scroll>svg{width:100%;min-width:0!important;max-width:100%!important;height:auto}
+ .rl-pdf-figure,.rl-study-phrase{break-inside:avoid}
+ .rl-pdf-section table{table-layout:auto!important;width:100%;font-size:10pt!important}
+ .rl-pdf-section thead{display:table-header-group}
+ .rl-pdf-section th{background:#F5F4EF;color:#182E46}
+ .rl-pdf-tone-table tbody tr:nth-child(odd){background:#F5F4EF}
+ .rl-rule-box{background:#B8AECF;color:#182E46;padding:8pt;border-radius:4pt}
+ .rl-reference-box{background:#F5F4EF;color:#182E46;padding:8pt}
+ .rl-phrase-lao{font-size:17pt;line-height:1.65;color:#182E46}
+ .rl-phrase-transcription,.rl-phrase-translation{font-size:11pt;line-height:1.5}
+ .rl-vocab-table td[lang=lo]{font-size:15pt;line-height:1.65}
+}
