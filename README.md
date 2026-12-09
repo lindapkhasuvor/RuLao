@@ -25,3 +25,6 @@ python scripts/check_site.py из корня. Локальный сервер: p
 
 ## Текущая архитектура
 См. docs/ARCHITECTURE.md и docs/LESSON_TEMPLATE.md. Реестры в data/; python scripts/build_catalog.py обновляет совместимый каталог и словарь. Проверка: python scripts/build_catalog.py --check и python scripts/check_site.py. Прогресс хранится в браузере, резервная копия JSON доступна на главной; никакой аналитики или регистрации. Журнал: docs/QA.md. Другие языки пока не опубликованы.
+
+## Laosawan Education
+RuLao — русскоязычный курс будущей международной платформы Laosawan Education. Единый фирменный стандарт Lilac Edition для всех версий: [docs/BRAND.md](docs/BRAND.md). Документ фиксирует целевой дизайн; текущий сайт пока не перекрашен. Другие языки и коммерческий доступ пока не опубликованы.
