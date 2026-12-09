@@ -8,7 +8,7 @@ header .brand::before{content:"Laosawan Education";color:var(--brand-gold);font-
 header .brand{flex-wrap:wrap;gap:.5rem 1rem}
 header .sub,header .muted,header .rl-global a{color:var(--brand-ivory)}
 header a:focus-visible{outline-color:var(--brand-lilac)}
-.orn{height:12px;opacity:1;background:var(--brand-navy) url("ornament-border.svg") repeat-x center / auto 100%}
+.orn{height:12px;opacity:1;background:var(--brand-navy) url("ornament-border.svg?v=20261209-3") repeat-x center / 32px 12px}
 .rl-dashboard-hero{background:var(--brand-navy)!important;color:var(--brand-ivory)!important}
 .rl-dashboard-hero h1,.rl-dashboard-hero .rl-hero-brand{color:var(--brand-ivory)!important}
 .rl-dashboard-hero p{color:var(--brand-lilac)!important}
@@ -94,7 +94,7 @@ body:has(.sheet){background:var(--brand-ivory)}
 
 /* Approved ornament roles: one shared border, two optional homepage accents. */
 @media screen{
-.rl-dashboard-hero::before{content:"";position:absolute;top:12px;right:12px;width:clamp(90px,18vw,144px);aspect-ratio:1;background:url("ornament-corner.svg") no-repeat center / contain;transform:scaleX(-1);pointer-events:none;opacity:1}
+.rl-dashboard-hero::before{content:"";position:absolute;top:12px;right:12px;width:clamp(90px,18vw,144px);aspect-ratio:1;background:url("ornament-corner.svg?v=20261209-3") no-repeat center / contain;transform:scaleX(-1);pointer-events:none;opacity:1}
 .rl-dashboard-hero::after{display:none}
 .rl-dashboard-hero{padding-right:clamp(112px,24%,190px)!important}
 .rl-dashboard-hero > *{position:relative;z-index:1;min-width:0}
