@@ -82,3 +82,23 @@
     margin:1.25rem 0 .6rem!important;
   }
 }
+
+/* v6: semantic reading blocks, not slices of print pages. */
+@media screen{
+  .rl-approved-body .rl-pdf-section{padding:clamp(14px,3vw,24px);margin:0 0 12px}
+  .rl-approved-body .rl-pdf-section h2.rl-pdf-heading{font-size:clamp(1.25rem,4.4vw,1.55rem);line-height:1.3!important}
+  .rl-approved-body .rl-pdf-section h3.rl-pdf-heading{font-size:1.13rem;line-height:1.35!important}
+  .rl-pdf-section>.rl-pdf-heading:first-child{margin-top:0!important}
+  .rl-pdf-text,.rl-pdf-bullet{line-height:1.65;margin:.55rem 0}
+  .rl-pdf-caption{font-size:.9rem;line-height:1.5;overflow-wrap:anywhere}
+  .rl-pdf-section>.rl-study-phrase:last-child{margin-bottom:0}
+  .rl-pdf-section .rl-reading-table{margin:0;table-layout:auto}
+  .rl-pdf-section .rl-reading-table thead th{background:var(--blue);color:#fff}
+  .rl-pdf-section .rl-reading-table th,.rl-pdf-section .rl-reading-table td{font-size:1rem;line-height:1.5;overflow-wrap:normal;word-break:normal}
+  .rl-pdf-section .rl-vocab-table td[lang=lo]{font-size:1.35rem;line-height:1.7}
+  .rl-pdf-section .rl-pdf-scroll{overflow-x:auto;overscroll-behavior-inline:contain}
+  .rl-pdf-section .rl-pdf-scroll>svg{min-width:min(var(--figure-min,0px),100%);max-width:100%}
+  .rl-pdf-section .rl-pdf-figure.rl-detail-figure .rl-pdf-scroll>svg{min-width:var(--figure-min,430px);max-width:none}
+  .rl-summary-section{background:#fff;border-color:#c8d4e3}
+  .rl-summary-section>.rl-pdf-heading:first-child{margin-bottom:1rem!important}
+}
