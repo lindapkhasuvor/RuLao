@@ -59,7 +59,7 @@
 
 /* Web typography is independent of the approved print page scale. */
 @media screen {
- .rl-pdf-text,.rl-pdf-bullet { overflow-wrap:normal; word-break:normal; hyphens:none; }
+ .rl-pdf-text,.rl-pdf-bullet { overflow-wrap:anywhere; word-break:normal; hyphens:none; }
  .rl-reading-table,.rl-pdf-tone-table table { table-layout:auto; font-size:1rem; }
  .rl-reading-table th,.rl-reading-table td,.rl-pdf-tone-table th,.rl-pdf-tone-table td { font-size:1rem; overflow-wrap:normal; word-break:normal; hyphens:none; padding:.5em .35em; }
  .rl-pdf-tone-table td:first-child { font-size:1rem; }
@@ -156,3 +156,11 @@
 .rl-concept-card strong{display:block;color:#182E46}
 .rl-concept-card p{margin:.2em 0 0;color:#252525;line-height:1.5}
 @media print{.rl-concept-card{break-inside:avoid}}
+
+/* Long plain-text URLs must wrap without widening the document. */
+.rl-approved-body :is(.rl-pdf-text,.rl-pdf-bullet,.rl-pdf-caption,a){overflow-wrap:anywhere;word-break:normal;min-width:0;max-width:100%}
+@media screen and (max-width:600px){
+ .rl-approved-body .rl-pdf-section .rl-pdf-scroll>svg{width:100%;min-width:0!important;max-width:100%!important;height:auto}
+ .rl-approved-body .rl-pdf-section .rl-pdf-scroll{overflow:visible}
+ .rl-approved-body .rl-pdf-section .rl-pdf-columns{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+}
