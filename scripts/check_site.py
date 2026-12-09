@@ -73,3 +73,22 @@ for p in root.rglob("*.html"):
         target=p.parent/unquote(u.path);require(target.exists(),(str(p.relative_to(root)),href))
 for path,content in outputs().items(): require(read(root/path)==content,("Stale generated file",path))
 print(f"OK: {len(rows)} lessons, {len(ready)} published pages, {len(lex)} vocabulary records, {len(seen)} form IDs, {n} answer keys; relative links and catalogue")
+
+
+# Regression guard: reviewed letter-name grids must remain native HTML, not PDF crops.
+expected_names={"ກ":"коа:`","ດ":"доа:`","ຕ":"тоа:`","ບ":"боа:`"}
+for lesson,expected_grids in [("1-5",2),("1-6",1)]:
+    for filename in ("index.html","approved-theory.html"):
+        page=read(root/"lessons"/lesson/filename)
+        tiles=re.findall(r'<div class="rl-mid rl-letter-name-tile">\s*<span lang="lo">([^<]+)</span>\s*<strong>([^<]+)</strong>\s*</div>',page)
+        require(len(tiles)==4*expected_grids,(lesson,filename,"letter name tile count"))
+        for letter,name in expected_names.items():
+            require(tiles.count((letter,name))==expected_grids,(lesson,filename,"letter name regression",letter))
+        require(page.count('class="rl-letter-name-grid"')==expected_grids,(lesson,filename,"compact letter grid"))
+        require(not re.search(r'aria-label="[КДТБ]"',page),(lesson,filename,"old sound-only figure"))
+        if lesson=="1-5":
+            require(page.count('class="rl-native-letter-card"')==4,(lesson,filename,"native association cards"))
+for path in ("AGENTS.md","docs/DESIGN.md","docs/BRAND.md","docs/LESSON_TEMPLATE.md"):
+    require("LEARNING_UI_STANDARD.md" in read(root/path),(path,"missing learning UI standard"))
+require((root/"docs/LEARNING_UI_STANDARD.md").is_file(),"Missing mandatory learning UI standard")
+print("OK: approved letter-name cards and learning UI documentation; browser layout still requires separate validation")
