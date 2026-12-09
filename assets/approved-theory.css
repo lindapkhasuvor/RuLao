@@ -56,3 +56,15 @@
 .rl-duration-short i { width: 50%; background: #c5a05a; }
 [data-source="Lao_Introduction_final.pdf"] .rl-duration-short i { width: 47.5%; background: #002868; }
 [data-source="Lao_Introduction_final.pdf"] .rl-duration-long i { background: #ce1126; }
+
+/* Web typography is independent of the approved print page scale. */
+@media screen {
+ .rl-pdf-text,.rl-pdf-bullet { overflow-wrap:normal; word-break:normal; hyphens:none; }
+ .rl-reading-table,.rl-pdf-tone-table table { table-layout:auto; font-size:1rem; }
+ .rl-reading-table th,.rl-reading-table td,.rl-pdf-tone-table th,.rl-pdf-tone-table td { font-size:1rem; overflow-wrap:normal; word-break:normal; hyphens:none; padding:.5em .35em; }
+ .rl-pdf-tone-table td:first-child { font-size:1rem; }
+ .rl-pdf-tone-table th:nth-child(n) { width:auto; }
+ .rl-vocab-table td[lang=lo] { font-size:1.35rem; line-height:1.8; }
+ .rl-pdf-section { padding:clamp(12px,3vw,24px); }
+ @media(max-width:480px) { .rl-reading-table th,.rl-reading-table td,.rl-pdf-tone-table th,.rl-pdf-tone-table td { padding:.4em .25em; } }
+}
